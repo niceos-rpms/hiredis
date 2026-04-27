@@ -1,0 +1,105 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:redis:hiredis:*:*:*:*:*:*:*:*",
+      "reason": "github redis/hiredis"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:hiredis:hiredis:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "make",
+      "redis"
+    ],
+    "Requires": [
+      "hiredis = 1.2.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/hiredis@1.2.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "ed6ec735eaba426277c474739ed32aaa6b46a0eaeeabcab4a8732cbceb868048",
+  "metadata_format": 2,
+  "package_dir": "hiredis",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/hiredis.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "hiredis-1.2.0.tar.gz",
+        "gost12": "70a07a41d2ade6eb1309382d38bb4c3b17a41bbd9691debdf71e1aa4fc3a556f",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "hiredis-1.2.0.tar.gz",
+        "remote_url": null,
+        "sha256": "82ad632d31ee05da13b537c124f819eb88e18851d9cb0c30ae0552084811588c",
+        "size": 126216,
+        "token": "hiredis-1.2.0.tar.gz",
+        "wanted": "hiredis-1.2.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.2.0-1",
+    "gost12": "a16ec33969d948a1af5ac158d11723e5bf37b3ecea4e0b02a1e82e0135e572e2",
+    "license": "BSD-3-Clause",
+    "name_tag": "hiredis",
+    "preprocessed_sha256": "c40ac6e507acb53b4bbf6bb28889d3852679e7f76ab0ea95e499f323df67d376",
+    "release": "1",
+    "sha256": "47c7030ae7056b732e9bb9c4b5eba9b23ea6be2b8f6c04d61b23ab90a3cd763b",
+    "summary": "C client library for the Redis database",
+    "url": "https://github.com/redis/hiredis",
+    "version": "1.2.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "redis/hiredis"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

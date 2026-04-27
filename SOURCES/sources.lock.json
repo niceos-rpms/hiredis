@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "hiredis-1.2.0.tar.gz",
+      "gost12": "70a07a41d2ade6eb1309382d38bb4c3b17a41bbd9691debdf71e1aa4fc3a556f",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "hiredis-1.2.0.tar.gz",
+      "remote_url": null,
+      "sha256": "82ad632d31ee05da13b537c124f819eb88e18851d9cb0c30ae0552084811588c",
+      "size": 126216,
+      "token": "hiredis-1.2.0.tar.gz",
+      "wanted": "hiredis-1.2.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "hiredis",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.2.0-1",
+    "name": "hiredis",
+    "release": "1",
+    "version": "1.2.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "hiredis.spec",
+    "gost12": "a16ec33969d948a1af5ac158d11723e5bf37b3ecea4e0b02a1e82e0135e572e2",
+    "preprocessed_sha256": "c40ac6e507acb53b4bbf6bb28889d3852679e7f76ab0ea95e499f323df67d376",
+    "sha256": "47c7030ae7056b732e9bb9c4b5eba9b23ea6be2b8f6c04d61b23ab90a3cd763b"
+  }
+}

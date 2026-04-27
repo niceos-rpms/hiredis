@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/redis/hiredis"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "hiredis",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "hiredis"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.2.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "47c7030ae7056b732e9bb9c4b5eba9b23ea6be2b8f6c04d61b23ab90a3cd763b"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ed6ec735eaba426277c474739ed32aaa6b46a0eaeeabcab4a8732cbceb868048"
+        }
+      ],
+      "purl": "pkg:rpm/hiredis@1.2.0-1",
+      "type": "library",
+      "version": "1.2.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "82ad632d31ee05da13b537c124f819eb88e18851d9cb0c30ae0552084811588c"
+        }
+      ],
+      "name": "hiredis-1.2.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "hiredis-1.2.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "hiredis-1.2.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/redis/hiredis"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "hiredis",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "hiredis"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.2.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "47c7030ae7056b732e9bb9c4b5eba9b23ea6be2b8f6c04d61b23ab90a3cd763b"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ed6ec735eaba426277c474739ed32aaa6b46a0eaeeabcab4a8732cbceb868048"
+        }
+      ],
+      "purl": "pkg:rpm/hiredis@1.2.0-1",
+      "type": "library",
+      "version": "1.2.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
